@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta content="width=device-width, initial-scale=1.0"
+          name="viewport">
+
+    <title>UniCourse — Teacher</title>
+
+    <link href="style.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+    <strong>UniCourse.</strong>
+
+    <button onclick="logout()">
+        Sign out
+    </button>
+
+</header>
+
+<main>
+
+    <section class="hero">
+
+        <span class="eyebrow">
+            Teacher portal
+        </span>
+
+        <h1>Teacher Dashboard</h1>
+
+        <p>
+            Manage your courses and student
+            enrollments in one place.
+        </p>
+
+    </section>
+
+    <p id="message" role="status"></p>
+
+    <p id="name"></p>
+
+    <div id="stats"></div>
+
+    <div class="teacher-layout">
+
+        <section>
+
+            <h2>Course editor</h2>
+
+            <form id="courseForm">
+
+                <input id="courseId" type="hidden">
+
+                <label>
+                    Course code
+
+                    <input
+                            id="code"
+                            maxlength="20"
+                            placeholder="CS104"
+                            required
+                    >
+                </label>
+
+                <label>
+                    Course name
+
+                    <input
+                            id="courseName"
+                            maxlength="120"
+                            placeholder="Software Engineering"
+                            required
+                    >
+                </label>
+
+                <label>
+                    Description
+
+                    <textarea
+                            id="description"
+                            maxlength="1000"
+                            placeholder="Write a short course description..."
+                    ></textarea>
+                </label>
+
+                <label>
+                    Credits
+
+                    <input
+                            id="credits"
+                            min="1"
+                            placeholder="5"
+                            required
+                            type="number"
+                    >
+                </label>
+
+                <button type="submit">
+                    Save course
+                </button>
+
+                <button id="reset" type="button">
+                    Clear form
+                </button>
+
+            </form>
+
+        </section>
+
+        <section>
+
+            <h2>My courses</h2>
+
+            <div class="cards" id="courses"></div>
+
+        </section>
+
+    </div>
+
+    <section>
+
+        <h2>Enrolled students</h2>
+
+        <div class="cards" id="mine"></div>
+
+    </section>
+
+</main>
+
+<script src="common.js"></script>
+<script src="teacher.js"></script>
+
+</body>
+</html>

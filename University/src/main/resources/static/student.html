@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta content="width=device-width, initial-scale=1.0"
+          name="viewport">
+
+    <title>UniCourse — Student</title>
+
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+    <strong>UniCourse.</strong>
+
+    <button onclick="logout()">
+        Sign out
+    </button>
+
+</header>
+
+<main>
+
+    <section class="hero">
+
+        <span class="eyebrow">
+            Student portal
+        </span>
+
+        <h1>Student Dashboard</h1>
+
+        <p>
+            Discover new courses and manage
+            your learning journey in one place.
+        </p>
+
+    </section>
+
+    <p id="message" role="status"></p>
+
+    <p id="name"></p>
+
+    <div id="stats"></div>
+
+    <section>
+
+        <h2>Explore courses</h2>
+
+        <input
+                aria-label="Search courses"
+                id="search"
+                placeholder="Search by course name or code..."
+                type="search"
+        >
+
+        <div class="cards" id="courses"></div>
+
+    </section>
+
+    <section>
+
+        <h2>My courses</h2>
+
+        <div class="cards" id="mine"></div>
+
+    </section>
+
+</main>
+
+<script src="common.js"></script>
+<script src="student.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0"
+          name="viewport">
+
+    <title>UniCourse — Welcome</title>
+
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body class="login-page">
+
+<header>
+    <strong>UniCourse.</strong>
+    <span>University Portal</span>
+</header>
+
+<main class="login-layout">
+
+    <section class="login-intro">
+
+        <span class="eyebrow">
+            Your academic space
+        </span>
+
+        <h1>
+            Your education.<br>
+            <span class="highlight">
+                Your future.
+            </span>
+        </h1>
+
+        <p>
+            A simple way to discover courses,
+            manage enrollments and organize
+            your academic journey.
+        </p>
+
+    </section>
+
+    <section class="login-card">
+
+        <h2>Welcome back</h2>
+
+        <p>Choose your account to continue.</p>
+
+        <p id="message" role="status"></p>
+
+        <form id="login">
+
+            <label>
+                Select your role
+
+                <select id="role">
+                    <option value="STUDENT">
+                        Student
+                    </option>
+
+                    <option value="TEACHER">
+                        Teacher
+                    </option>
+                </select>
+            </label>
+
+            <label>
+                Select your account
+
+                <select id="person" required>
+                </select>
+            </label>
+
+            <button type="submit">
+                Continue
+            </button>
+
+        </form>
+
+        <p class="login-footer">
+            University Course Management System
+        </p>
+
+    </section>
+
+</main>
+
+<script src="common.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>
